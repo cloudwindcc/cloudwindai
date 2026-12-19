@@ -1,5 +1,4 @@
 import React from 'react';
-import { OrganizationChart } from './OrganizationChart';
 
 export const AboutEN: React.FC = () => (
   <section id="about" className="content-section" style={{ padding: '6rem 2rem', maxWidth: '1200px', margin: '2rem auto', position: 'relative', zIndex: 1, backgroundColor: 'rgba(10, 15, 31, 0.7)', borderRadius: '8px' }}>
@@ -19,6 +18,5 @@ export const AboutEN: React.FC = () => (
         </ul>
       </div>
     </div>
-    <OrganizationChart english />
   </section>
 );

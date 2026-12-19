@@ -7,7 +7,6 @@ export const ServicesEN: React.FC = () => {
       description:
         'Design and development of websites and digital content tools, including brand content, web experiences and marketing data organisation.',
       features: ['Website/App Generation', 'Content Engine', 'Brand Story Planning', 'Marketing Analytics'],
-      price: 'From $1,280 USD',
       icon: '🚀',
     },
     {
@@ -15,7 +14,6 @@ export const ServicesEN: React.FC = () => {
       description:
         'AI agents and automation tools for internal knowledge, customer support and routine workflows.',
       features: ['AI-Assisted Development', 'Service Agents', 'Workflow Automation', 'Role Assistants'],
-      price: 'Scenario-based Quote',
       icon: '⚙️',
     },
     {
@@ -23,7 +21,6 @@ export const ServicesEN: React.FC = () => {
       description:
         'Build knowledge bases, dashboards and analysis tools from business data to support information management and operational planning.',
       features: ['Private Knowledge Base', 'Decision Models', 'Business Insight Analysis', 'Strategic Planning'],
-      price: 'From $65 USD/hour',
       icon: '🎯',
     },
     {
@@ -31,7 +28,6 @@ export const ServicesEN: React.FC = () => {
       description:
         'Design and build corporate websites, content platforms and web applications, from prototypes to ongoing maintenance.',
       features: ['Corporate Websites', 'Content Platforms', 'App Prototypes', 'Maintenance & Iteration'],
-      price: 'Project-based Quote',
       icon: '🧩',
     },
   ];
@@ -101,10 +97,7 @@ export const ServicesEN: React.FC = () => {
               </div>
             </div>
 
-            <div className="flex justify-between items-center gap-4">
-              <span className="text-base font-bold text-green-400">
-                {service.price}
-              </span>
+            <div className="flex justify-end items-center gap-4">
               <a href="#contact" className="bg-sky-600 hover:bg-sky-700 text-white px-4 py-2 rounded-lg text-sm transition-colors duration-300">
                 Consult Now
               </a>

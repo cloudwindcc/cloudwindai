@@ -8,7 +8,6 @@ export const Services: React.FC = () => {
       description:
         '網站及數字內容工具的設計與開發，涵蓋品牌內容、網站體驗和營銷數據整理。',
       features: ['AI 網站/App 生成', '內容引擎', '品牌故事策劃', '營銷數據分析'],
-      price: '10,000 HKD 起',
       icon: '🚀',
     },
     {
@@ -17,7 +16,6 @@ export const Services: React.FC = () => {
       description:
         '為內部知識檢索、客戶支援及日常流程建立智能體和自動化工具，減少重複操作。',
       features: ['AI 輔助開發', '智能客服與 Agent', '流程自動化', '崗位助手定製'],
-      price: '按場景評估',
       icon: '⚙️',
     },
     {
@@ -26,7 +24,6 @@ export const Services: React.FC = () => {
       description:
         '基於企業資料建立知識庫、數據面板及分析工具，協助團隊整理資訊與支援營運規劃。',
       features: ['私有知識庫', '決策支持模型', '商業洞察分析', '戰略規劃輔助'],
-      price: '500 HKD/小時起',
       icon: '🎯',
     },
     {
@@ -35,7 +32,6 @@ export const Services: React.FC = () => {
       description:
         '按需求設計企業網站、內容平台及網絡應用，提供原型、前端開發與後續維護。',
       features: ['企業網站', '內容平台', '應用原型', '維護與迭代'],
-      price: '按項目評估',
       icon: '🧩',
     },
   ];
@@ -106,10 +102,7 @@ export const Services: React.FC = () => {
               </div>
             </div>
 
-            <div className="flex justify-between items-center gap-4">
-              <span className="text-base font-bold text-green-400">
-                {service.price}
-              </span>
+            <div className="flex justify-end items-center gap-4">
               <a
                 href="#contact"
                 className="bg-sky-600 hover:bg-sky-700 text-white px-4 py-2 rounded-lg text-sm transition-colors duration-300"

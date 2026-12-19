@@ -24,6 +24,19 @@ export const Footer: React.FC<FooterProps> = ({ year = new Date().getFullYear() 
               <a href="https://www.cloudwind.ai" target="_blank" rel="noopener noreferrer">www.CloudWind.AI</a>
             </div>
           </div>
+          <div className="business-website-block">
+            <h2 className="business-contact-label">{english ? 'PARTNER LINKS' : '友情鏈接'}</h2>
+            <div className="business-websites">
+              <a href="https://www.hkstp.org" target="_blank" rel="noopener noreferrer">{english ? 'Hong Kong Science Park' : '香港科技園'}</a>
+              <a href="https://www.cyberport.hk" target="_blank" rel="noopener noreferrer">{english ? 'Cyberport' : '香港數碼港'}</a>
+              <a href="https://gbatc.org" target="_blank" rel="noopener noreferrer">GBATC</a>
+              <a href="https://www.gogochart.com" target="_blank" rel="noopener noreferrer">GoGoChart</a>
+              <a href="https://www.lierda.com" target="_blank" rel="noopener noreferrer">{english ? 'Lierda Smart Badge' : '利爾達智慧工牌'}</a>
+              <a href="https://www.one-link.cn" target="_blank" rel="noopener noreferrer">{english ? 'One-Link' : '壹串通'}</a>
+              <a href="https://www.focusmedia.cn" target="_blank" rel="noopener noreferrer">{english ? 'Focus Media' : '分眾傳媒'}</a>
+              <a href="https://3hk.xyz" target="_blank" rel="noopener noreferrer">3HK</a>
+            </div>
+          </div>
           <div className="business-whatsapp">
             <div className="whatsapp-qr"><img src="/contact/whatsapp-contact.jpg" alt="WhatsApp contact QR code" width="740" height="1600" /></div>
             <div className="business-whatsapp-copy"><strong>WhatsApp</strong><small>{english ? 'Scan to contact us.' : '使用 WhatsApp 掃碼聯絡我們。'}</small></div>
