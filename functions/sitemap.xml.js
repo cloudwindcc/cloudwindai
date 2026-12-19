@@ -1,4 +1,4 @@
-const lastmod = "2026-11-02";
+const lastmod = "2026-12-19";
 
 function escapeXml(value) {
   return value
@@ -11,16 +11,21 @@ function escapeXml(value) {
 
 export function onRequestGet({ request }) {
   const { origin } = new URL(request.url);
+  const homeAlternates = `    <xhtml:link rel="alternate" hreflang="zh-Hant" href="${origin}/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="${origin}/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${origin}/"/>`;
   const urls = [
     {
       loc: `${origin}/`,
       priority: "1.0",
       changefreq: "monthly",
+      alternates: homeAlternates,
     },
     {
       loc: `${origin}/en`,
       priority: "0.9",
       changefreq: "monthly",
+      alternates: homeAlternates,
     },
     {
       loc: `${origin}/global`,
@@ -31,14 +36,14 @@ export function onRequestGet({ request }) {
   ];
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls
   .map(
     (url) => `  <url>
     <loc>${escapeXml(url.loc)}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>${url.changefreq}</changefreq>
-    <priority>${url.priority}</priority>
+    <priority>${url.priority}</priority>${url.alternates ? `\n${url.alternates}` : ""}
   </url>`
   )
   .join("\n")}

@@ -38,7 +38,7 @@ export const Footer: React.FC<FooterProps> = ({ year = new Date().getFullYear() 
             </div>
           </div>
           <div className="business-whatsapp">
-            <div className="whatsapp-qr"><img src="/contact/whatsapp-contact.jpg" alt="WhatsApp contact QR code" width="740" height="1600" /></div>
+            <div className="whatsapp-qr"><img src="/contact/whatsapp-contact.svg" alt="WhatsApp contact QR code" width="330" height="330" /></div>
             <div className="business-whatsapp-copy"><strong>WhatsApp</strong><small>{english ? 'Scan to contact us.' : '使用 WhatsApp 掃碼聯絡我們。'}</small></div>
           </div>
         </div>

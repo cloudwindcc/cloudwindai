@@ -1,0 +1,87 @@
+# CloudWind AI Limited（雲風智能有限公司）— Full Profile
+
+雲起風行，AI 驅動企業增長。
+
+雲風智能有限公司（CloudWind AI Limited）成立於香港，位於香港數碼港（Unit 405-414, Level 4 Core E, CyberPort 3, Hong Kong），專注 AI 應用、企業流程工具與數字產品開發，為傳統企業提供 AI 落地、營運自動化、數據分析與數字產品開發服務，協助團隊改善工作流程與數字體驗。
+
+CloudWind AI Limited is a Hong Kong-based AI services company at Cyberport. It helps traditional enterprises adopt AI through implementation projects, operations automation, data analysis and digital product development.
+
+## CloudWind Growth Stack
+
+把「技術能力」整理成可以被管理、衡量和複製的增長系統：
+
+1. AI 落地 — 從場景拆解到原型交付。
+2. 營運自動化 — 以智能體承接重複流程。
+3. 戰略決策 — 把數據轉化為管理判斷。
+4. 數字產品 — 設計與開發網站及企業應用。
+
+適合希望建立 AI 工具、優化內部流程及開發數字產品的企業團隊。
+
+## Services 核心業務
+
+### AI 智能營銷套件（AI Marketing Suite）
+
+網站及數字內容工具的設計與開發，涵蓋品牌內容、網站體驗和營銷數據整理。
+核心功能：AI 網站/App 生成、內容引擎、品牌故事策劃、營銷數據分析。
+
+### AI 營運與智能體助手（AI Operations & Agents）
+
+為內部知識檢索、客戶支援及日常流程建立智能體和自動化工具，減少重複操作。
+核心功能：AI 輔助開發、智能客服與 Agent、流程自動化、崗位助手定製。
+
+### AI 戰略決策引擎（AI Strategy Engine）
+
+基於企業資料建立知識庫、數據面板及分析工具，協助團隊整理資訊與支援營運規劃。
+核心功能：私有知識庫、決策支持模型、商業洞察分析、戰略規劃輔助。
+
+### 網站與應用開發（Web & App Development）
+
+按需求設計企業網站、內容平台及網絡應用，提供原型、前端開發與後續維護。
+核心功能：企業網站、內容平台、應用原型、維護與迭代。
+
+服務按項目需求確定交付範圍，歡迎預約諮詢：https://cloudwindai.com/#contact
+
+## How we work 合作方式
+
+- 需求訪談與業務流程梳理
+- 原型設計與功能驗證
+- 網站、應用與智能體開發
+- 上線後維護與迭代
+
+項目交付流程：了解需求（確認使用者、工作流程及具體交付目標）→ 設計原型（以可檢視的頁面或功能原型討論方案）→ 開發迭代（按確認的範圍實作、測試並持續調整）。
+
+## Selected Client Cases 部分客戶案例
+
+完整案例頁：https://cloudwindai.com/cases
+
+1. 3HK Hub（https://hub.3hk.xyz）— AI 商業機會網絡，連接關鍵節點、合作路徑與高價值商業信息。
+2. 港續 · 香港人才服務 Hong Kong Companion（https://gaocai.3hk.xyz）— 合併高才與優才服務入口，提供申請前自檢、日常聯繫維護和續簽材料清單。
+3. 大選擇 · Daxuanze（https://daxuanze.com）— 以內容、案例與互動工具呈現日常決策框架。
+4. ZuMac（https://zumac.cc）— 獨享實體 Mac 租賃與遠程使用服務，提供靈活租期和中文支持。
+5. GBATC（https://gbatc.org）— 粵港澳大灣區科技領軍人才創新驅動中心官方網站，促進大灣區科技人才交流與產學研合作。
+6. Clawd.city（https://clawd.city）— OpenClaw 生態門戶，彙集智能代理、ClawdBot、開發資源及社區動態。
+
+## Global Collaboration Map 全球合作地圖
+
+https://cloudwindai.com/global
+
+香港為公司所在地，現有已簽約客戶及已執行項目均位於香港。地圖上其他節點僅表示拓展中或潛在合作夥伴接洽中的地理參考，不代表當地營運、辦公室或已執行項目。技術服務範圍：AI 應用（知識工具及專用 AI 助手）、流程工具（為重複工作設計自動化流程）、數字產品（網站、應用與內容平台）。
+
+## Partner Links 友情鏈接
+
+- 香港科技園 Hong Kong Science Park — https://www.hkstp.org
+- 香港數碼港 Cyberport — https://www.cyberport.hk
+- GBATC 粵港澳大灣區科技領軍人才創新驅動中心 — https://gbatc.org
+- GoGoChart — https://www.gogochart.com
+- 利爾達智慧工牌 Lierda Smart Badge — https://www.lierda.com
+- 壹串通 One-Link — https://www.one-link.cn
+- 分眾傳媒 Focus Media — https://www.focusmedia.cn
+- 3HK — https://3hk.xyz
+
+## Contact 聯絡我們
+
+- 地址 Address: Unit 405-414, Level 4 Core E, CyberPort 3, Hong Kong（香港數碼港）
+- 郵箱 Email: info@cloudwindai.com
+- 電話 Phone / WhatsApp: +852 6475 9959
+- 官網 Website: https://cloudwindai.com
+- 產品站 Product site: https://www.cloudwind.ai

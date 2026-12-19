@@ -1,0 +1,40 @@
+# CloudWind AI Limited（雲風智能有限公司）
+
+> CloudWind AI Limited is a Hong Kong-based AI services company located at Cyberport. It helps traditional enterprises adopt AI through implementation projects, operations automation, data analysis and digital product development. 雲風智能為企業提供 AI 落地、營運自動化、數據分析與數字產品開發服務。
+
+## Company
+
+- Legal name: 雲風智能有限公司 (CloudWind AI Limited)
+- Location: Unit 405-414, Level 4 Core E, CyberPort 3, Hong Kong
+- Email: info@cloudwindai.com
+- Phone: +852 6475 9959
+- Product site: [CloudWind.AI](https://www.cloudwind.ai)
+
+## Services
+
+- [AI Marketing Suite](https://cloudwindai.com/#services): design and development of websites and digital content tools, covering brand content, website experience and marketing data organisation. Features: AI website/app generation, content engine, brand story planning, marketing data analysis.
+- [AI Operations & Agents](https://cloudwindai.com/#services): agents and automation tools for internal knowledge retrieval, customer support and daily workflows. Features: AI-assisted development, smart customer service and agents, process automation, role-specific assistant customisation.
+- [AI Strategy Engine](https://cloudwindai.com/#services): knowledge bases, data dashboards and analysis tools built on enterprise data for operational planning. Features: private knowledge base, decision support models, business insight analysis, strategic planning support.
+- [Web & App Development](https://cloudwindai.com/#services): corporate websites, content platforms and web applications, from prototype and front-end development to maintenance.
+
+## Pages
+
+- [Homepage (Traditional Chinese)](https://cloudwindai.com/)
+- [Homepage (English)](https://cloudwindai.com/en)
+- [Selected Client Cases](https://cloudwindai.com/cases): website and digital product case studies, including 3HK Hub, Hong Kong Companion, Daxuanze, ZuMac, GBATC and Clawd.city.
+- [Global Collaboration Map](https://cloudwindai.com/global): Hong Kong is the company location; other map nodes are prospective collaboration directions only.
+
+## Full text
+
+- [llms-full.txt](https://cloudwindai.com/llms-full.txt): full company profile, service details, case descriptions and partner links in one file.
+
+## Partner links
+
+- [Hong Kong Science Park 香港科技園](https://www.hkstp.org)
+- [Cyberport 香港數碼港](https://www.cyberport.hk)
+- [GBATC 粵港澳大灣區科技領軍人才創新驅動中心](https://gbatc.org)
+- [GoGoChart](https://www.gogochart.com)
+- [Lierda Smart Badge 利爾達智慧工牌](https://www.lierda.com)
+- [One-Link 壹串通](https://www.one-link.cn)
+- [Focus Media 分眾傳媒](https://www.focusmedia.cn)
+- [3HK](https://3hk.xyz)
